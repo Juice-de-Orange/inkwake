@@ -1,5 +1,8 @@
 # inkwake — a colour e-ink dashboard that is switched off most of the day
 
+> **Paused.** I'm not developing or supporting this project right now. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 inkwake drives an **M5Stack PaperColor** (4" Spectra 6 colour e-ink, ESP32-S3) as
 a wall dashboard. Three times a day the board switches itself on, fetches a
 finished frame from a small server, paints it and cuts its own power again.
@@ -191,8 +194,7 @@ Other open ideas are tracked as [issues](https://github.com/Juice-de-Orange/inkw
 
 ## Contributing
 
-Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
-Issues labelled `good first issue` are a good place to start. Please report
+Contribution conventions are in [CONTRIBUTING.md](CONTRIBUTING.md). Please report
 security problems privately, as described in [SECURITY.md](SECURITY.md).
 
 ## License
